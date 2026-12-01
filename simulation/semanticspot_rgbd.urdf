@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<robot name="SemanticSpotRGBD">
+  <webots>
+    <plugin type="semanticspot_webots.semanticspot_rgbd_driver.SemanticSpotRGBDDriver"/>
+  </webots>
+</robot>

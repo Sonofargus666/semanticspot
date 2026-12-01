@@ -1,0 +1,38 @@
+{
+  "map_name": "Factory Demo 01",
+  "frame_id": "map",
+  "stations": [
+    {
+      "id": "inspection_a",
+      "name": "Inspection Station A",
+      "type": "inspection station",
+      "area": "north",
+      "near": ["red machine", "robot cell"],
+      "pose": {"x": 2.5, "y": 1.0, "yaw_deg": 90}
+    },
+    {
+      "id": "inspection_b",
+      "name": "Inspection Station B",
+      "type": "inspection station",
+      "area": "south",
+      "near": ["blue cabinet", "conveyor belt"],
+      "pose": {"x": -1.5, "y": -2.0, "yaw_deg": 0}
+    },
+    {
+      "id": "assembly_a",
+      "name": "Assembly Station",
+      "type": "assembly station",
+      "area": "east",
+      "near": ["blue cabinet"],
+      "pose": {"x": 4.0, "y": -0.5, "yaw_deg": 180}
+    },
+    {
+      "id": "charging_a",
+      "name": "Charging Dock",
+      "type": "charging dock",
+      "area": "west",
+      "near": ["green shelf"],
+      "pose": {"x": -3.0, "y": 0.5, "yaw_deg": 0}
+    }
+  ]
+}
